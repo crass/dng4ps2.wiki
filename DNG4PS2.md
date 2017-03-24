@@ -67,7 +67,7 @@ You can read about last changes in [changes_en.txt](https://github.com/crass/dng
 
 # Other links
 
-*    How to translate dng4ps2 into your language
+*    [[How to translate dng4ps2 into your language|Translating]]
 *    Don't you like colors in your photo after processing by DNG2PS2?
 *    Screenshots
 
