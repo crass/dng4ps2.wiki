@@ -10,7 +10,7 @@ If you don't like colors on your images after developing DNG files, possibly the
 __Important!__ Before taking picture you need to do the following:
 
 #### On a PC
-1.    Download this [image]() and save it on your PC
+1.    Download this [image](https://github.com/crass/dng4ps2/raw/master/docs/pallete.PNG) and save it on your PC
 1.    Open it with full screen mode
 
 #### with camera
